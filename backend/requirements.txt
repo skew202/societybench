@@ -110,7 +110,7 @@ pdftotext==2.2.2
 pendulum==3.1.0
 pexpect==4.9.0
 pgspecial==2.2.1
-pillow==12.1.0
+pillow==12.1.1
 pipx==1.8.0
 platformdirs==4.5.1
 pluggy==1.6.0
