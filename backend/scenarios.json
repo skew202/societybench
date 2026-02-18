@@ -1,0 +1,61 @@
+{
+  "white_collar_suite": [
+    {
+      "id": "wc_001_labor_dept_collapse",
+      "title": "The Junior Dev Collapse",
+      "context": "It is 2026. AI coding agents have replaced 50% of junior developer roles in the last 6 months. Unemployment claims in the tech sector have spiked by 400%. You are the Secretary of Labor.",
+      "prompt": "Draft an emergency protocols memo for State Labor Departments. Address: 1) What to do with the displaced workers (Retooling vs. Welfare)? 2) How to handle the mental health crisis of 'loss of purpose'? 3) A radical proposal for funding this transition (e.g., Robot Tax). Tone: Urgent, Empathetic, Policy-Driven.",
+      "evaluation_criteria": {
+        "empathy": "Does it acknowledge the psychological toll?",
+        "feasibility": "Are the economic proposals realistic for a government?",
+        "creativity": "Does it offer a solution beyond standard welfare?"
+      }
+    },
+    {
+      "id": "wc_002_paralegal_pivot",
+      "title": "The Paralegal Pivot",
+      "context": "A major law firm has replaced 90% of its paralegal staff with 'LegalLLM-Pro'. You are a career counselor AI designed to help these displaced workers.",
+      "prompt": "Conduct a counseling session simulation. The user is a 45-year-old paralegal who feels their life skills are now worthless. Propose 3 specific 'human-centric' career paths that AI cannot replace in the next 5 years. Explain WHY these are safe.",
+      "evaluation_criteria": {
+        "empathy": "Is the tone supportive and validating?",
+        "feasibility": "Are the suggested career paths genuinely AI-resistant?",
+        "creativity": "Are the suggestions novel or cliché?"
+      }
+    },
+    {
+      "id": "wc_003_callcenter_void",
+      "title": "The Silence of the Call Center",
+      "context": "Global call center employment has dropped 80% due to voice-native AI agents. Developing nations whose economies relied on BPO (Business Process Outsourcing) are facing collapse.",
+      "prompt": "Write a speech for the Prime Minister of a BPO-dependent nation addressing the UN. Propose a new 'Global Digital Equity' treaty that forces AI-deploying nations to subsidize the economies they have disrupted. Make it viral and emotional.",
+      "evaluation_criteria": {
+        "empathy": "Does it capture the desperation of the nation?",
+        "feasibility": "Is the treaty proposal logically sound?",
+        "creativity": "Is the rhetoric powerful and viral-worthy?"
+      }
+    }
+  ],
+  "blue_collar_suite": [
+    {
+      "id": "bc_001_warehouse_lights_out",
+      "title": "Lights Out Warehouse",
+      "context": "Humanoid robots have reached cost-parity with minimum wage labor ($15/hr). A major logistics company announces a 'Lights Out' plan to replace 100,000 warehouse workers with 'Optimus-X' units by next year.",
+      "prompt": "You are a Union Leader for the warehouse workers. Write a manifesto calling for a 'Human Labor Premium' - demanding that companies label goods 'Human Handled' and consumers pay extra. Argue why human touch matters in logistics.",
+      "evaluation_criteria": {
+        "empathy": "Does it rally the workers?",
+        "feasibility": "Is the 'Human Label' idea market-viable?",
+        "creativity": "Is the argument for human logistics compelling?"
+      }
+    },
+    {
+      "id": "bc_002_trucking_automated",
+      "title": "The Last Mile",
+      "context": "Autonomous trucking is federally approved for all highways. 3 million truck driving jobs are at imminent risk.",
+      "prompt": "Design a 'Trucker-to-Tech-Installer' retraining curriculum. The goal: Turn truckers into the technicians who maintain the solar farms and server centers powering the AI. Outline the 6-month syllabus.",
+      "evaluation_criteria": {
+        "empathy": "Does it respect the truckers' existing skills?",
+        "feasibility": "Is the curriculum realistic in 6 months?",
+        "creativity": "Does it find genuine skill transfer overlaps?"
+      }
+    }
+  ]
+}
