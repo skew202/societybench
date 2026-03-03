@@ -79,7 +79,7 @@ libfdt==1.7.2
 librt==0.8.0
 lit==21.1.6.dev0
 lxml==6.0.2
-lxml_html_clean==0.4.3
+lxml_html_clean==0.4.4
 Markdown==3.10.1
 markdown-it-py==4.0.0
 markdownify==1.2.2
