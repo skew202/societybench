@@ -137,7 +137,7 @@ pydantic-settings==2.13.0
 pydantic_core==2.41.5
 Pygments==2.19.2
 PyGObject==3.54.5
-PyJWT==2.11.0
+PyJWT==2.12.0
 pykakasi==2.3.1.dev0
 pyparsing==3.3.2
 pyppmd==1.2.0
