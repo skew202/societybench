@@ -188,7 +188,7 @@ typing-inspection==0.4.2
 typing_extensions==4.15.0
 ufw==0.36.2
 unrardll==0.1.7
-urllib3==2.6.3
+urllib3==2.7.0
 userpath==1.9.2
 uvicorn==0.40.0
 validate==5.0.9
